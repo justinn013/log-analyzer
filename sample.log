@@ -1,0 +1,7 @@
+2026-12-01 08:00:01 FAIL user=admin ip=192.0.2.10
+2026-12-01 08:00:03 FAIL user=admin ip=192.0.2.10
+2026-12-01 08:00:05 FAIL user=root ip=192.0.2.10
+2026-12-01 08:00:07 FAIL user=root ip=192.0.2.10
+2026-12-01 08:00:09 FAIL user=test ip=192.0.2.10
+2026-12-01 08:05:00 OK user=justin ip=198.51.100.7
+2026-12-01 08:06:12 FAIL user=justin ip=198.51.100.7
